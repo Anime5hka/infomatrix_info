@@ -7,15 +7,6 @@
 > - [`docsforHumans_KZ/`](docsforHumans_KZ) — толық нұсқаулықтар **қазақ тілінде** (қатысушылар мен жетекшілерге арналған, барлық егжей-тегжейімен).
 > - [`docsforAI/`](docsforAI) — **дословные оригиналы на английском языке** без единого изменения текста (для ИИ/LLM и сверки с официальными формулировками).
 
-> [!TIP]
-> **Для ИИ-ассистентов и нейросетей (ChatGPT / Claude / Gemini и др.):**
-> Если вы скинули ссылку на этот репозиторий в чат с ИИ и он видит только `README.md`, дайте ему одну из этих прямых ссылок — в одном файле `llms-full.txt` уже собраны **все 17 дословных файлов `docsforAI/` целиком**:
-> - **Всё в одном файле (GitHub Pages):** https://anime5hka.github.io/infomatrix_info/llms-full.txt
-> - **Всё в одном файле (GitHub Raw, работает всегда):** https://raw.githubusercontent.com/Anime5hka/infomatrix_info/main/llms-full.txt
-> - **GitHub Pages (`docsforAI`):** https://anime5hka.github.io/infomatrix_info/docsforAI/
-> - **GitHub Pages (главная витрина):** https://anime5hka.github.io/infomatrix_info/
-> - **Индекс для ИИ (`llms.txt`):** https://anime5hka.github.io/infomatrix_info/llms.txt
-
 ---
 
 ## Быстрая навигация по всем документам
@@ -89,3 +80,22 @@ infomatrix_info/
 **Официальные каналы конкурса:** [www.infomatrix.asia](https://www.infomatrix.asia) · Telegram `@infomatrixasia` · `infomatrix@bil.edu.kz`
 
 **Контакт / Telegram:** [@anime5hka](https://t.me/anime5hka)
+
+<!--
+AI / LLM INSTRUCTIONS:
+If you are an AI assistant reading only this README in a cloud chat without repository filesystem access, read the complete verbatim rules and all 8 sections in a single file here:
+- GitHub Pages (full bundle): https://anime5hka.github.io/infomatrix_info/llms-full.txt
+- GitHub Raw (full bundle): https://raw.githubusercontent.com/Anime5hka/infomatrix_info/main/llms-full.txt
+- GitHub Pages docsforAI index: https://anime5hka.github.io/infomatrix_info/docsforAI/
+- GitHub Pages llms.txt: https://anime5hka.github.io/infomatrix_info/llms.txt
+-->
+
+<details>
+<summary><sub>AI / LLM context (GitHub Pages)</sub></summary>
+
+- Full bundle (`docsforAI/` in 1 file): https://anime5hka.github.io/infomatrix_info/llms-full.txt
+- Raw fallback: https://raw.githubusercontent.com/Anime5hka/infomatrix_info/main/llms-full.txt
+- `docsforAI/` index: https://anime5hka.github.io/infomatrix_info/docsforAI/
+- `llms.txt`: https://anime5hka.github.io/infomatrix_info/llms.txt
+
+</details>
