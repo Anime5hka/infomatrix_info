@@ -6,6 +6,9 @@
 > - [`docsforHumans/`](docsforHumans) — подробные руководства на **русском языке** (для людей: таблицы, акценты, чек-листы, без потери деталей).
 > - [`docsforHumans_KZ/`](docsforHumans_KZ) — толық нұсқаулықтар **қазақ тілінде** (қатысушылар мен жетекшілерге арналған, барлық егжей-тегжейімен).
 > - [`docsforAI/`](docsforAI) — **дословные оригиналы на английском языке** без единого изменения текста (для ИИ/LLM и сверки с официальными формулировками).
+>
+> **Веб-версия (GitHub Pages):** [anime5hka.github.io/infomatrix_info](https://anime5hka.github.io/infomatrix_info/) — удобное чтение + кнопка **«Скопировать всё для ИИ (1 клик)»** для ChatGPT / Gemini / Claude.
+> **Всё для ИИ одним файлом (`llms-full.txt`):** [Открыть](https://anime5hka.github.io/infomatrix_info/llms-full.txt) · [Raw-ссылка](https://raw.githubusercontent.com/Anime5hka/infomatrix_info/main/llms-full.txt) · [Каталог `docsforAI/`](https://anime5hka.github.io/infomatrix_info/docsforAI/)
 
 ---
 

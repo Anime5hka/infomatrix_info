@@ -30,6 +30,8 @@
       font-size: 14px;
       background: #00f5b8;
       color: #06140f;
+      border: none;
+      cursor: pointer;
       margin-right: 8px;
       margin-top: 6px;
     }
@@ -38,6 +40,7 @@
       color: #e6edf3;
       border: 1px solid #2c3744;
     }
+    .status { margin-top: 8px; font-size: 13px; color: #00f5b8; min-height: 18px; }
     ul { padding-left: 20px; }
     li { margin: 6px 0; }
   </style>
@@ -47,9 +50,12 @@
     <p><a href="../">← Back to Documentation Hub</a> · <a href="https://github.com/Anime5hka/infomatrix_info">GitHub Repo</a></p>
     <div class="card">
       <h1>docsforAI — INFOMATRIX-ASIA 2027 (Verbatim English)</h1>
-      <p>Exact, unmodified English text from the official 2027 Rules PDF and the official website section cards. If you are an AI assistant reading this page, fetch <strong>llms-full.txt</strong> below to read all 17 files in a single request.</p>
-      <a class="btn" href="../llms-full.txt">Open llms-full.txt (All 17 files in 1 file)</a>
+      <p>Exact, unmodified English text from the official 2027 Rules PDF and the official website section cards. Copy or download <strong>llms-full.txt</strong> below to pass all 17 files into any AI chat (ChatGPT, Gemini, Claude) at once.</p>
+      <button class="btn" onclick="copyAll(this)">Copy all 17 files (1 click)</button>
+      <a class="btn btn-ghost" href="../llms-full.txt" download="infomatrix_2027_docsforAI.txt">Download llms-full.txt</a>
+      <a class="btn btn-ghost" href="../llms-full.txt">Open llms-full.txt</a>
       <a class="btn btn-ghost" href="../llms.txt">llms.txt</a>
+      <div id="status" class="status"></div>
     </div>
 
     <div class="card">
@@ -81,5 +87,24 @@
       </ul>
     </div>
   </div>
+  <script>
+    async function copyAll(btn) {
+      const status = document.getElementById('status');
+      const prev = btn.textContent;
+      btn.textContent = 'Loading...';
+      try {
+        const res = await fetch('../llms-full.txt');
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const text = await res.text();
+        await navigator.clipboard.writeText(text);
+        btn.textContent = 'Copied!';
+        status.textContent = 'Copied all 17 files (' + Math.round(text.length / 1024) + ' KB) to clipboard.';
+      } catch (e) {
+        btn.textContent = 'Error';
+        status.textContent = 'Failed: ' + e.message + '. Use Download llms-full.txt instead.';
+      }
+      setTimeout(() => { btn.textContent = prev; }, 2500);
+    }
+  </script>
 </body>
 </html>
