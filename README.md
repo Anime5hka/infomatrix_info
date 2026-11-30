@@ -73,3 +73,5 @@ infomatrix_info/
 ```
 
 **Официальные каналы конкурса:** [www.infomatrix.asia](https://www.infomatrix.asia) · Telegram `@infomatrixasia` · `infomatrix@bil.edu.kz`
+
+**Контакт / Telegram:** [@anime5hka](https://t.me/anime5hka)
