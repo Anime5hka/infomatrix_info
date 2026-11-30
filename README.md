@@ -1,63 +1,44 @@
-# INFOMATRIX-ASIA 2027 — Правила и разбор секций
+# INFOMATRIX-ASIA 2027 — Правила и разбор всех секций (`infomatrix_info`)
 
 > [!NOTE]
-> **О чем этот репозиторий:** здесь собрана и структурирована вся ключевая информация о международном конкурсе школьников **INFOMATRIX-ASIA 2027** (Астана, Казахстан).
-> Материалы взяты из официального документа правил 2027 года и карточек секций с сайта конкурса и разделены на две папки:
-> - [`docsforHumans/`](docsforHumans) — **подробные руководства на понятном русском языке** для участников, наставников и команд (без потери деталей, с таблицами, акцентами и чек-листами).
-> - [`docsforAI/`](docsforAI) — **дословные оригиналы на английском языке** без единого изменения текста (удобно скармливать LLM/ИИ-ассистентам, проверять точные формулировки правил и цитировать требования).
-
-> [!IMPORTANT]
-> В репозитории оставлены только **Общие правила (Sections 1–17)** и **4 выбранные технические/научные секции**:
-> **01 AI Solutions**, **02 AI Hackathon with IoT**, **04 Hardware Control** и **05 Science & Data**.
-> Неактуальные для нашей команды секции (Computer Art AI, Short Movie, Arduino Hackathon, Media Competition) намеренно исключены из детальных разборов.
+> **О чем этот репозиторий:** здесь собрана и структурирована вся информация о международном конкурсе школьников **INFOMATRIX-ASIA 2027** (Астана, Казахстан) по **всем 8 секциям** и **Общим правилам**.
+> Материалы взяты из официального PDF-регламента 2027 года и карточек секций с сайта конкурса и разложены по трем папкам:
+> - [`docsforHumans/`](docsforHumans) — подробные руководства на **русском языке** (для людей: таблицы, акценты, чек-листы, без потери деталей).
+> - [`docsforHumans_KZ/`](docsforHumans_KZ) — толық нұсқаулықтар **қазақ тілінде** (қатысушылар мен жетекшілерге арналған, барлық егжей-тегжейімен).
+> - [`docsforAI/`](docsforAI) — **дословные оригиналы на английском языке** без единого изменения текста (для ИИ/LLM и сверки с официальными формулировками).
 
 ---
 
-## Быстрая навигация
+## Быстрая навигация по всем документам
 
-### Для людей (на русском, с полными деталями)
+| Раздел / Секция | Русский (RU) | Қазақша (KZ) | Оригинал (EN, для ИИ) |
+| --- | --- | --- | --- |
+| **Общие правила (Sections 1–17)** | [00_General_Rules_RU.md](docsforHumans/00_General_Rules_RU.md) | [00_General_Rules_KZ.md](docsforHumans_KZ/00_General_Rules_KZ.md) | [00_General_Rules.md](docsforAI/00_General_Rules.md) |
+| **01. AI Solutions** *(App. 1)* | [01_AI_Solutions_RU.md](docsforHumans/01_AI_Solutions_RU.md) | [01_AI_Solutions_KZ.md](docsforHumans_KZ/01_AI_Solutions_KZ.md) | [Карточка](docsforAI/01_AI_Solutions.md) · [Appendix 1](docsforAI/Appendix_1_AI_Solutions.md) |
+| **02. AI Hackathon with IoT** *(App. 2)* | [02_AI_Hackathon_with_IoT_RU.md](docsforHumans/02_AI_Hackathon_with_IoT_RU.md) | [02_AI_Hackathon_with_IoT_KZ.md](docsforHumans_KZ/02_AI_Hackathon_with_IoT_KZ.md) | [Карточка](docsforAI/02_AI_Hackathon_with_IoT.md) · [Appendix 2](docsforAI/Appendix_2_AI_Hackathon_with_IoT.md) |
+| **03. Media Competition** *(App. 8)* | [03_Media_Competition_RU.md](docsforHumans/03_Media_Competition_RU.md) | [03_Media_Competition_KZ.md](docsforHumans_KZ/03_Media_Competition_KZ.md) | [Карточка](docsforAI/03_Media_Competition.md) · [Appendix 8](docsforAI/Appendix_8_Media_Competition.md) |
+| **04. Hardware Control** *(App. 3)* | [04_Hardware_Control_RU.md](docsforHumans/04_Hardware_Control_RU.md) | [04_Hardware_Control_KZ.md](docsforHumans_KZ/04_Hardware_Control_KZ.md) | [Карточка](docsforAI/04_Hardware_Control.md) · [Appendix 3](docsforAI/Appendix_3_Hardware_Control.md) |
+| **05. Science & Data** *(App. 4)* | [05_Science_and_Data_RU.md](docsforHumans/05_Science_and_Data_RU.md) | [05_Science_and_Data_KZ.md](docsforHumans_KZ/05_Science_and_Data_KZ.md) | [Карточка](docsforAI/05_Science_and_Data.md) · [Appendix 4](docsforAI/Appendix_4_Science_and_Data.md) |
+| **06. Arduino Hackathon** *(App. 7)* | [06_Arduino_Hackathon_RU.md](docsforHumans/06_Arduino_Hackathon_RU.md) | [06_Arduino_Hackathon_KZ.md](docsforHumans_KZ/06_Arduino_Hackathon_KZ.md) | [Карточка](docsforAI/06_Arduino_Hackathon.md) · [Appendix 7](docsforAI/Appendix_7_Arduino_Hackathon.md) |
+| **07. Computer Art AI** *(App. 5)* | [07_Computer_Art_AI_RU.md](docsforHumans/07_Computer_Art_AI_RU.md) | [07_Computer_Art_AI_KZ.md](docsforHumans_KZ/07_Computer_Art_AI_KZ.md) | [Карточка](docsforAI/07_Computer_Art_AI.md) · [Appendix 5](docsforAI/Appendix_5_Computer_Art_AI.md) |
+| **08. Short Movie** *(App. 6)* | [08_Short_Movie_RU.md](docsforHumans/08_Short_Movie_RU.md) | [08_Short_Movie_KZ.md](docsforHumans_KZ/08_Short_Movie_KZ.md) | [Карточка](docsforAI/08_Short_Movie.md) · [Appendix 6](docsforAI/Appendix_6_Short_Movie.md) |
 
-| Документ | Что внутри | Ссылка |
-| --- | --- | --- |
-| **Общие правила (Sections 1–17)** | Возраст, команды, дедлайны, регистрация, стенды, запреты, штрафы, квоты дипломов | [docsforHumans/00_General_Rules_RU.md](docsforHumans/00_General_Rules_RU.md) |
-| **01. AI Solutions** | Софт с обязательным ИИ-компонентом, код-ревью и живое демо | [docsforHumans/01_AI_Solutions_RU.md](docsforHumans/01_AI_Solutions_RU.md) |
-| **02. AI Hackathon with IoT** | Отбор с CRUDL (без ИИ!) + доработка ИИ-задач на очном хакатоне | [docsforHumans/02_AI_Hackathon_with_IoT_RU.md](docsforHumans/02_AI_Hackathon_with_IoT_RU.md) |
-| **04. Hardware Control** | Свое физическое устройство («железо» в основе), журнал разработки и GitHub | [docsforHumans/04_Hardware_Control_RU.md](docsforHumans/04_Hardware_Control_RU.md) |
-| **05. Science & Data** | Научное исследование с гипотезой, реальными данными, анализом и Word-отчетом | [docsforHumans/05_Science_and_Data_RU.md](docsforHumans/05_Science_and_Data_RU.md) |
-
-### Для ИИ и сверки с оригиналом (verbatim English)
-
-<details>
-<summary>Развернуть список всех 9 исходных файлов в <code>docsforAI/</code> и оригинальный PDF</summary>
-
-**Из официального PDF-регламента:**
-- [docsforAI/00_General_Rules.md](docsforAI/00_General_Rules.md) — General Rules (Sections 1–17)
-- [docsforAI/Appendix_1_AI_Solutions.md](docsforAI/Appendix_1_AI_Solutions.md) — Appendix 1: AI Solutions
-- [docsforAI/Appendix_2_AI_Hackathon_with_IoT.md](docsforAI/Appendix_2_AI_Hackathon_with_IoT.md) — Appendix 2: AI Hackathon with IoT
-- [docsforAI/Appendix_3_Hardware_Control.md](docsforAI/Appendix_3_Hardware_Control.md) — Appendix 3: Hardware Control
-- [docsforAI/Appendix_4_Science_and_Data.md](docsforAI/Appendix_4_Science_and_Data.md) — Appendix 4: Science and Data
-
-**Карточки секций с сайта (дословно):**
-- [docsforAI/01_AI_Solutions.md](docsforAI/01_AI_Solutions.md)
-- [docsforAI/02_AI_Hackathon_with_IoT.md](docsforAI/02_AI_Hackathon_with_IoT.md)
-- [docsforAI/04_Hardware_Control.md](docsforAI/04_Hardware_Control.md)
-- [docsforAI/05_Science_and_Data.md](docsforAI/05_Science_and_Data.md)
-
-**Исходный PDF-документ:**
-- [2027 Rules for Organizing and Conducting the International Competition \_INFOMATRIX-ASIA\_.pdf](2027%20Rules%20for%20Organizing%20and%20Conducting%20the%20International%20Competition%20_INFOMATRIX-ASIA_.pdf)
-
-</details>
+**Исходный PDF-документ:** [2027 Rules for Organizing and Conducting the International Competition \_INFOMATRIX-ASIA\_.pdf](2027%20Rules%20for%20Organizing%20and%20Conducting%20the%20International%20Competition%20_INFOMATRIX-ASIA_.pdf)
 
 ---
 
-## Сравнение 4 выбранных секций
+## Сравнение всех 8 секций
 
-| Секция | Формат Финала | Документация на отбор | Видео | GitHub / GitLab | Особенности по ИИ и защите |
-| --- | --- | --- | --- | --- | --- |
-| [**01. AI Solutions**](docsforHumans/01_AI_Solutions_RU.md) | Презентация, код-ревью и стенд | PDF (EN, A4, 5–10 стр.) | YouTube, до 2 мин (живое приложение) | Опционально (публичный) | **ИИ-компонент обязателен** (без него 0 баллов). Защита 10 мин + код-ревью |
-| [**02. AI Hackathon with IoT**](docsforHumans/02_AI_Hackathon_with_IoT_RU.md) | Очная разработка (хакатон) + защита | PDF (EN, A4, 5–10 стр., с CRUDL) | YouTube, до 2 мин (все 5 CRUDL) | Опционально (публичный) | **На отбор — СТРОГО БЕЗ ИИ!** ИИ добавляют на Финале. На защите обязательны все участники |
-| [**04. Hardware Control**](docsforHumans/04_Hardware_Control_RU.md) | Презентация и стенд | PDF-отчет (EN, 5 разделов + журнал с датами) | YouTube (устройство в действии) | **Обязательно** (код, схемы, parts list, CAD/PCB/3D) | Главная функция — на «железе». Повтор прошлогоднего проекта запрещен. На Финал привезти бумажный отчет |
-| [**05. Science & Data**](docsforHumans/05_Science_and_Data_RU.md) | Презентация и стенд | **MS Word** (`.doc`/`.docx`, EN, TNR 12 pt, A4) | YouTube (гипотеза, метод, результаты) | Excel/CSV датасет (рекомендуется) | Обязательна проверяемая гипотеза. Опровергнутая гипотеза оценивается полноценно. На Финал привезти бумажный отчет |
+| № | Секция | Формат Финала | Что сдавать на Онлайн-отбор | Ключевые особенности / ограничения |
+| --- | --- | --- | --- | --- |
+| **01** | [**AI Solutions**](docsforHumans/01_AI_Solutions_RU.md) | Презентация, код-ревью и стенд | PDF (EN, A4, 5–10 стр.) + YouTube до 2 мин + GitHub/GitLab (опц.) | **ИИ-компонент обязателен** (без него 0 баллов). Защита 10 мин + код-ревью |
+| **02** | [**AI Hackathon with IoT**](docsforHumans/02_AI_Hackathon_with_IoT_RU.md) | Очная разработка (хакатон) + защита | PDF (EN, A4, 5–10 стр., с CRUDL) + YouTube до 2 мин (все 5 CRUDL) + GitHub/GitLab (опц.) | **На отбор — СТРОГО БЕЗ ИИ!** ИИ встраивают на Финале. На защите обязательны все участники |
+| **03** | [**Media Competition**](docsforHumans/03_Media_Competition_RU.md) | Два дня подряд (формат за 1 день) | Открытый Instagram/TikTok на руководителя/школу: **ровно 2 видео до 30 сек** (школа + команда) | В bio только название команды и школы. Лайки/просмотры не оцениваются. Отдельный мерч «Media» |
+| **04** | [**Hardware Control**](docsforHumans/04_Hardware_Control_RU.md) | Презентация и стенд | PDF-отчет (5 разделов + журнал с датами) + YouTube + **GitHub (обязательно)** | Главная функция — на «железе». Повтор прошлогоднего проекта запрещен. Бумажный отчет на Финал |
+| **05** | [**Science & Data**](docsforHumans/05_Science_and_Data_RU.md) | Презентация и стенд | **MS Word** (`.doc`/`.docx`, EN, TNR 12 pt, A4) + YouTube + Excel/CSV (рек.) | Обязательна проверяемая гипотеза. Опровергнутая гипотеза оценивается полноценно. Бумажный отчет на Финал |
+| **06** | [**Arduino Hackathon**](docsforHumans/06_Arduino_Hackathon_RU.md) | Сборка на месте (On-site build) | **Подробные правила (Appendix 7) еще не опубликованы** | Командная скоростная сборка и программирование устройств на базе Arduino |
+| **07** | [**Computer Art AI**](docsforHumans/07_Computer_Art_AI_RU.md) | Презентация, стенд + Studio Challenge | YouTube (3–5 мин, процесс) + 1 ссылка на папку: Process Book (10–20 стр.), AI Disclosure Form, слои/таймлапс, декларация, часы/инструменты | Анимация до 5 мин ИЛИ серия графики (3+ работы). Первые 3 этапа — `H`/`H+AI`. На Финале 30-мин челлендж без ИИ |
+| **08** | [**Short Movie**](docsforHumans/08_Short_Movie_RU.md) | Презентация и стенд | Фильм на YouTube (3–5 мин) + бэкстейдж (до 2–3 мин с именами всех участников) | **На 1-е место — только 10 приоритетных тем.** Обязательно в кадре ключ + фраза «Thank you» с таймкодами |
 
 ---
 
@@ -76,25 +57,19 @@
 ## Структура репозитория
 
 ```text
-infomatrix_research/
+infomatrix_info/
 ├── README.md
 ├── 2027 Rules for Organizing and Conducting the International Competition _INFOMATRIX-ASIA_.pdf
-├── docsforAI/                                  # Дословные тексты на английском (без правок)
+├── docsforAI/                                  # Дословные тексты на английском (17 файлов, без правок)
 │   ├── 00_General_Rules.md
-│   ├── 01_AI_Solutions.md
-│   ├── 02_AI_Hackathon_with_IoT.md
-│   ├── 04_Hardware_Control.md
-│   ├── 05_Science_and_Data.md
-│   ├── Appendix_1_AI_Solutions.md
-│   ├── Appendix_2_AI_Hackathon_with_IoT.md
-│   ├── Appendix_3_Hardware_Control.md
-│   └── Appendix_4_Science_and_Data.md
-└── docsforHumans/                              # Понятные разборы на русском (для людей)
-    ├── 00_General_Rules_RU.md
-    ├── 01_AI_Solutions_RU.md
-    ├── 02_AI_Hackathon_with_IoT_RU.md
-    ├── 04_Hardware_Control_RU.md
-    └── 05_Science_and_Data_RU.md
+│   ├── 01_AI_Solutions.md ... 08_Short_Movie.md
+│   └── Appendix_1_AI_Solutions.md ... Appendix_8_Media_Competition.md
+├── docsforHumans/                              # Подробные руководства на русском (9 файлов)
+│   ├── 00_General_Rules_RU.md
+│   └── 01_AI_Solutions_RU.md ... 08_Short_Movie_RU.md
+└── docsforHumans_KZ/                           # Толық нұсқаулықтар қазақ тілінде (9 файл)
+    ├── 00_General_Rules_KZ.md
+    └── 01_AI_Solutions_KZ.md ... 08_Short_Movie_KZ.md
 ```
 
 **Официальные каналы конкурса:** [www.infomatrix.asia](https://www.infomatrix.asia) · Telegram `@infomatrixasia` · `infomatrix@bil.edu.kz`

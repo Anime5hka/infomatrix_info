@@ -1,4 +1,6 @@
-[← Главная](../README.md) · **Общие правила** · [01 AI Solutions](01_AI_Solutions_RU.md) · [02 AI Hackathon with IoT](02_AI_Hackathon_with_IoT_RU.md) · [04 Hardware Control](04_Hardware_Control_RU.md) · [05 Science & Data](05_Science_and_Data_RU.md)
+🌐 **Русский** · [Қазақша](../docsforHumans_KZ/00_General_Rules_KZ.md) · [English (AI)](../docsforAI/00_General_Rules.md)
+
+[← Главная](../README.md) · **Общие правила** · [01 AI Solutions](01_AI_Solutions_RU.md) · [02 AI Hackathon](02_AI_Hackathon_with_IoT_RU.md) · [03 Media](03_Media_Competition_RU.md) · [04 Hardware](04_Hardware_Control_RU.md) · [05 Science & Data](05_Science_and_Data_RU.md) · [06 Arduino](06_Arduino_Hackathon_RU.md) · [07 Computer Art AI](07_Computer_Art_AI_RU.md) · [08 Short Movie](08_Short_Movie_RU.md)
 
 ---
 
@@ -48,7 +50,7 @@
 
 ## 3. Секции конкурса (2026–2027)
 
-В общих правилах перечислены 8 секций (подробные разборы в этом репозитории подготовлены по 4 выбранным техническим/научным секциям):
+В общих правилах перечислены все 8 секций конкурса — подробный разбор есть по каждой из них:
 
 | Секция | Формат Финала | Разбор (RU) | Приложение |
 | --- | --- | --- | --- |
@@ -56,10 +58,10 @@
 | **AI Hackathon with IoT** | Разработка на месте (офлайн) | [Открыть](02_AI_Hackathon_with_IoT_RU.md) | Приложение 2 |
 | **Hardware Control** | Презентация и стенд | [Открыть](04_Hardware_Control_RU.md) | Приложение 3 |
 | **Science and Data** | Презентация и стенд | [Открыть](05_Science_and_Data_RU.md) | Приложение 4 |
-| Computer Art AI | Презентация и стенд | — | Приложение 5 |
-| Short Movie | Презентация и стенд | — | Приложение 6 |
-| Arduino Hackathon | Сборка на месте | — | Приложение 7 |
-| Media Competition | Два дня подряд; формат объявляется за 1 день до Финала | — | Приложение 8 |
+| **Computer Art AI** | Презентация и стенд | [Открыть](07_Computer_Art_AI_RU.md) | Приложение 5 |
+| **Short Movie** | Презентация и стенд | [Открыть](08_Short_Movie_RU.md) | Приложение 6 |
+| **Arduino Hackathon** | Сборка на месте | [Открыть](06_Arduino_Hackathon_RU.md) | Приложение 7 |
+| **Media Competition** | Два дня подряд; формат объявляется за 1 день до Финала | [Открыть](03_Media_Competition_RU.md) | Приложение 8 |
 
 *Примечание:* Оргкомитет может открыть, объединить или закрыть любую секцию не позднее закрытия регистрации.
 

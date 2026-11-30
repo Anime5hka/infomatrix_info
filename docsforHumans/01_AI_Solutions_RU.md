@@ -1,4 +1,6 @@
-[← Главная](../README.md) · [Общие правила](00_General_Rules_RU.md) · **01 AI Solutions** · [02 AI Hackathon with IoT](02_AI_Hackathon_with_IoT_RU.md) · [04 Hardware Control](04_Hardware_Control_RU.md) · [05 Science & Data](05_Science_and_Data_RU.md)
+🌐 **Русский** · [Қазақша](../docsforHumans_KZ/01_AI_Solutions_KZ.md) · [English (AI)](../docsforAI/Appendix_1_AI_Solutions.md)
+
+[← Главная](../README.md) · [Общие правила](00_General_Rules_RU.md) · **01 AI Solutions** · [02 AI Hackathon](02_AI_Hackathon_with_IoT_RU.md) · [03 Media](03_Media_Competition_RU.md) · [04 Hardware](04_Hardware_Control_RU.md) · [05 Science & Data](05_Science_and_Data_RU.md) · [06 Arduino](06_Arduino_Hackathon_RU.md) · [07 Computer Art AI](07_Computer_Art_AI_RU.md) · [08 Short Movie](08_Short_Movie_RU.md)
 
 ---
 
