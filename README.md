@@ -7,6 +7,15 @@
 > - [`docsforHumans_KZ/`](docsforHumans_KZ) — толық нұсқаулықтар **қазақ тілінде** (қатысушылар мен жетекшілерге арналған, барлық егжей-тегжейімен).
 > - [`docsforAI/`](docsforAI) — **дословные оригиналы на английском языке** без единого изменения текста (для ИИ/LLM и сверки с официальными формулировками).
 
+> [!TIP]
+> **Для ИИ-ассистентов и нейросетей (ChatGPT / Claude / Gemini и др.):**
+> Если вы скинули ссылку на этот репозиторий в чат с ИИ и он видит только `README.md`, дайте ему одну из этих прямых ссылок — в одном файле `llms-full.txt` уже собраны **все 17 дословных файлов `docsforAI/` целиком**:
+> - **Всё в одном файле (GitHub Pages):** https://anime5hka.github.io/infomatrix_info/llms-full.txt
+> - **Всё в одном файле (GitHub Raw, работает всегда):** https://raw.githubusercontent.com/Anime5hka/infomatrix_info/main/llms-full.txt
+> - **GitHub Pages (`docsforAI`):** https://anime5hka.github.io/infomatrix_info/docsforAI/
+> - **GitHub Pages (главная витрина):** https://anime5hka.github.io/infomatrix_info/
+> - **Индекс для ИИ (`llms.txt`):** https://anime5hka.github.io/infomatrix_info/llms.txt
+
 ---
 
 ## Быстрая навигация по всем документам
@@ -59,8 +68,13 @@
 ```text
 infomatrix_info/
 ├── README.md
+├── index.html                                  # Веб-витрина для GitHub Pages
+├── llms.txt                                    # Индекс ссылок для ИИ-агентов
+├── llms-full.txt                               # Все 17 файлов docsforAI одним файлом для ИИ-чатов
+├── .nojekyll
 ├── 2027 Rules for Organizing and Conducting the International Competition _INFOMATRIX-ASIA_.pdf
-├── docsforAI/                                  # Дословные тексты на английском (17 файлов, без правок)
+├── docsforAI/                                  # Дословные тексты на английском (17 файлов .md + index.html)
+│   ├── index.html
 │   ├── 00_General_Rules.md
 │   ├── 01_AI_Solutions.md ... 08_Short_Movie.md
 │   └── Appendix_1_AI_Solutions.md ... Appendix_8_Media_Competition.md

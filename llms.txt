@@ -1,0 +1,26 @@
+# INFOMATRIX-ASIA 2027 (infomatrix_info)
+
+> Official 2027 INFOMATRIX-ASIA competition rules (General Rules Sections 1-17 and Section Appendices 1-8) plus website section cards.
+
+## Single-file full dump for AI
+- [Complete verbatim docsforAI bundle](https://anime5hka.github.io/infomatrix_info/llms-full.txt)
+- [Complete verbatim docsforAI bundle (GitHub Raw)](https://raw.githubusercontent.com/Anime5hka/infomatrix_info/main/llms-full.txt)
+
+## Individual verbatim files (docsforAI)
+- [00_General_Rules.md](https://anime5hka.github.io/infomatrix_info/docsforAI/00_General_Rules.md)
+- [01_AI_Solutions.md](https://anime5hka.github.io/infomatrix_info/docsforAI/01_AI_Solutions.md)
+- [Appendix_1_AI_Solutions.md](https://anime5hka.github.io/infomatrix_info/docsforAI/Appendix_1_AI_Solutions.md)
+- [02_AI_Hackathon_with_IoT.md](https://anime5hka.github.io/infomatrix_info/docsforAI/02_AI_Hackathon_with_IoT.md)
+- [Appendix_2_AI_Hackathon_with_IoT.md](https://anime5hka.github.io/infomatrix_info/docsforAI/Appendix_2_AI_Hackathon_with_IoT.md)
+- [03_Media_Competition.md](https://anime5hka.github.io/infomatrix_info/docsforAI/03_Media_Competition.md)
+- [Appendix_8_Media_Competition.md](https://anime5hka.github.io/infomatrix_info/docsforAI/Appendix_8_Media_Competition.md)
+- [04_Hardware_Control.md](https://anime5hka.github.io/infomatrix_info/docsforAI/04_Hardware_Control.md)
+- [Appendix_3_Hardware_Control.md](https://anime5hka.github.io/infomatrix_info/docsforAI/Appendix_3_Hardware_Control.md)
+- [05_Science_and_Data.md](https://anime5hka.github.io/infomatrix_info/docsforAI/05_Science_and_Data.md)
+- [Appendix_4_Science_and_Data.md](https://anime5hka.github.io/infomatrix_info/docsforAI/Appendix_4_Science_and_Data.md)
+- [06_Arduino_Hackathon.md](https://anime5hka.github.io/infomatrix_info/docsforAI/06_Arduino_Hackathon.md)
+- [Appendix_7_Arduino_Hackathon.md](https://anime5hka.github.io/infomatrix_info/docsforAI/Appendix_7_Arduino_Hackathon.md)
+- [07_Computer_Art_AI.md](https://anime5hka.github.io/infomatrix_info/docsforAI/07_Computer_Art_AI.md)
+- [Appendix_5_Computer_Art_AI.md](https://anime5hka.github.io/infomatrix_info/docsforAI/Appendix_5_Computer_Art_AI.md)
+- [08_Short_Movie.md](https://anime5hka.github.io/infomatrix_info/docsforAI/08_Short_Movie.md)
+- [Appendix_6_Short_Movie.md](https://anime5hka.github.io/infomatrix_info/docsforAI/Appendix_6_Short_Movie.md)
