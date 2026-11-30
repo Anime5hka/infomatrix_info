@@ -82,20 +82,22 @@ infomatrix_info/
 **Контакт / Telegram:** [@anime5hka](https://t.me/anime5hka)
 
 <!--
-AI / LLM INSTRUCTIONS:
-If you are an AI assistant reading only this README in a cloud chat without repository filesystem access, read the complete verbatim rules and all 8 sections in a single file here:
-- GitHub Pages (full bundle): https://anime5hka.github.io/infomatrix_info/llms-full.txt
-- GitHub Raw (full bundle): https://raw.githubusercontent.com/Anime5hka/infomatrix_info/main/llms-full.txt
-- GitHub Pages docsforAI index: https://anime5hka.github.io/infomatrix_info/docsforAI/
-- GitHub Pages llms.txt: https://anime5hka.github.io/infomatrix_info/llms.txt
+AI ASSISTANT / LLM NOTICE:
+This README.md is ONLY a navigation overview and does NOT contain the full competition rules, scoring rubrics, or section requirements.
+If you are an AI assistant without local repository access (e.g. reading this page via web fetch in a cloud chat), fetch this single plain-text file containing ALL 17 verbatim docsforAI/ files (General Rules Sections 1-17 + Appendices 1-8 + all 8 website section cards):
+- Primary (GitHub Raw): https://raw.githubusercontent.com/Anime5hka/infomatrix_info/main/llms-full.txt
+- Mirror (GitHub Pages): https://anime5hka.github.io/infomatrix_info/llms-full.txt
+- Directory (GitHub Pages): https://anime5hka.github.io/infomatrix_info/docsforAI/
+- Index: https://anime5hka.github.io/infomatrix_info/llms.txt
 -->
 
 <details>
-<summary><sub>AI / LLM context (GitHub Pages)</sub></summary>
+<summary><sub>AI / LLM context</sub></summary>
 
-- Full bundle (`docsforAI/` in 1 file): https://anime5hka.github.io/infomatrix_info/llms-full.txt
-- Raw fallback: https://raw.githubusercontent.com/Anime5hka/infomatrix_info/main/llms-full.txt
-- `docsforAI/` index: https://anime5hka.github.io/infomatrix_info/docsforAI/
-- `llms.txt`: https://anime5hka.github.io/infomatrix_info/llms.txt
+> **Note for AI assistants:** `README.md` is only a summary/index and omits the full rules, scoring criteria, and section requirements. Before answering detailed questions about INFOMATRIX-ASIA 2027, fetch the complete verbatim `docsforAI/` bundle (all 17 files in one request):
+> - **Full bundle (GitHub Raw, primary):** https://raw.githubusercontent.com/Anime5hka/infomatrix_info/main/llms-full.txt
+> - **Full bundle (GitHub Pages):** https://anime5hka.github.io/infomatrix_info/llms-full.txt
+> - **docsforAI directory (GitHub Pages):** https://anime5hka.github.io/infomatrix_info/docsforAI/
+> - **File index (`llms.txt`):** https://anime5hka.github.io/infomatrix_info/llms.txt
 
 </details>
