@@ -1,3 +1,47 @@
+THIS FILE IS LONG. If your tool cuts it off, open the small files below instead.
+
+INFOMATRIX-ASIA 2027: all documents as small plain-text files.
+Each section file is complete together with the general rules files. English is the official text.
+
+English (official wording):
+https://anime5hka.github.io/infomatrix_info/ai/en-00-general-rules-part1.txt
+https://anime5hka.github.io/infomatrix_info/ai/en-00-general-rules-part2.txt
+https://anime5hka.github.io/infomatrix_info/ai/en-01-ai-solutions.txt
+https://anime5hka.github.io/infomatrix_info/ai/en-02-ai-hackathon-iot.txt
+https://anime5hka.github.io/infomatrix_info/ai/en-03-media.txt
+https://anime5hka.github.io/infomatrix_info/ai/en-04-hardware-control-part1.txt
+https://anime5hka.github.io/infomatrix_info/ai/en-04-hardware-control-part2.txt
+https://anime5hka.github.io/infomatrix_info/ai/en-05-science-data.txt
+https://anime5hka.github.io/infomatrix_info/ai/en-06-arduino.txt
+https://anime5hka.github.io/infomatrix_info/ai/en-07-computer-art-ai.txt
+https://anime5hka.github.io/infomatrix_info/ai/en-08-short-movie.txt
+
+Русский (пересказ):
+https://anime5hka.github.io/infomatrix_info/ai/ru-00-general-rules-part1.txt
+https://anime5hka.github.io/infomatrix_info/ai/ru-00-general-rules-part2.txt
+https://anime5hka.github.io/infomatrix_info/ai/ru-01-ai-solutions.txt
+https://anime5hka.github.io/infomatrix_info/ai/ru-02-ai-hackathon-iot.txt
+https://anime5hka.github.io/infomatrix_info/ai/ru-03-media.txt
+https://anime5hka.github.io/infomatrix_info/ai/ru-04-hardware-control-part1.txt
+https://anime5hka.github.io/infomatrix_info/ai/ru-04-hardware-control-part2.txt
+https://anime5hka.github.io/infomatrix_info/ai/ru-05-science-data.txt
+https://anime5hka.github.io/infomatrix_info/ai/ru-06-arduino.txt
+https://anime5hka.github.io/infomatrix_info/ai/ru-07-computer-art-ai.txt
+https://anime5hka.github.io/infomatrix_info/ai/ru-08-short-movie.txt
+
+Қазақша (аударма):
+https://anime5hka.github.io/infomatrix_info/ai/kz-00-general-rules-part1.txt
+https://anime5hka.github.io/infomatrix_info/ai/kz-00-general-rules-part2.txt
+https://anime5hka.github.io/infomatrix_info/ai/kz-01-ai-solutions.txt
+https://anime5hka.github.io/infomatrix_info/ai/kz-02-ai-hackathon-iot.txt
+https://anime5hka.github.io/infomatrix_info/ai/kz-03-media.txt
+https://anime5hka.github.io/infomatrix_info/ai/kz-04-hardware-control.txt
+https://anime5hka.github.io/infomatrix_info/ai/kz-05-science-data.txt
+https://anime5hka.github.io/infomatrix_info/ai/kz-06-arduino.txt
+https://anime5hka.github.io/infomatrix_info/ai/kz-07-computer-art-ai.txt
+https://anime5hka.github.io/infomatrix_info/ai/kz-08-short-movie.txt
+=== END OF FILE LIST ===
+
 # INFOMATRIX-ASIA 2027 — Complete Verbatim Docs for AI (docsforAI)
 # Source: https://github.com/Anime5hka/infomatrix_info
 # Pages:  https://anime5hka.github.io/infomatrix_info/docsforAI/

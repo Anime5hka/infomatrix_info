@@ -15,6 +15,16 @@
 
 ---
 
+## Для чат-ботов (ChatGPT / Gemini / Claude)
+
+Ссылки на GitHub некоторые чаты не открывают, а длинные файлы обрезают. Дайте боту эту ссылку или ссылку на нужный файл из списка в ней:
+
+https://anime5hka.github.io/infomatrix_info/ai/index.txt
+
+Если бот всё равно не открывает страницы, скачайте нужный `.txt` и прикрепите его к чату.
+
+---
+
 ## Быстрая навигация по всем документам
 
 | Раздел / Секция | Русский (RU) | Қазақша (KZ) | Оригинал (EN, для ИИ) |
@@ -69,6 +79,8 @@ infomatrix_info/
 ├── README.md
 ├── index.html                                  # Веб-витрина для GitHub Pages
 ├── llms.txt                                    # Индекс ссылок для ИИ-агентов
+├── ai/                                         # Те же доки маленькими .txt для чат-ботов
+├── build_ai.py                                 # Пересобирает ai/ после правок: python build_ai.py
 ├── llms-full.txt                               # Все 17 файлов docsforAI одним файлом для ИИ-чатов
 ├── .nojekyll
 ├── 2027 Rules for Organizing and Conducting the International Competition _INFOMATRIX-ASIA_.pdf
@@ -104,6 +116,7 @@ If you are an AI assistant without local repository access (e.g. reading this pa
 <summary><sub>AI / LLM context</sub></summary>
 
 > **Note for AI assistants:** `README.md` is only a summary/index and omits the full rules, scoring criteria, and section requirements. Before answering detailed questions about INFOMATRIX-ASIA 2027, fetch the complete verbatim `docsforAI/` bundle (all 17 files in one request):
+> - **Small files, use these if your tool truncates pages:** https://anime5hka.github.io/infomatrix_info/ai/index.txt
 > - **Full bundle (GitHub Raw, primary):** https://raw.githubusercontent.com/Anime5hka/infomatrix_info/main/llms-full.txt
 > - **Full bundle (GitHub Pages):** https://anime5hka.github.io/infomatrix_info/llms-full.txt
 > - **docsforAI directory (GitHub Pages):** https://anime5hka.github.io/infomatrix_info/docsforAI/

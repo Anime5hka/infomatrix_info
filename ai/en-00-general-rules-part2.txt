@@ -1,0 +1,110 @@
+INFOMATRIX-ASIA 2027 | 00-general-rules | en | part 2 of 2
+Index of all files: https://anime5hka.github.io/infomatrix_info/ai/index.txt
+
+## 9. Stands
+
+9.1 The Organizer provides each Team with a stand, one table, two chairs and one extension cord. The display area is no more than 165 × 125 cm.
+
+9.2 The stand must reflect the actual content of the project.
+
+9.3 Permitted: printed posters and banners within the display area, models and prototypes, screens and laptops, battery-powered LED lighting, handouts, school and national flags, and any other materials the Participants choose, provided they do not contradict the legislation of the Republic of Kazakhstan or these Rules.
+
+9.4 Prohibited: decorations extending beyond the stand, noisy devices, smoke, open flame, high-voltage equipment, double-sided tape on the stand walls, and any materials that could damage the premises.
+
+9.5 During the stand judging hours stated in the schedule, at least one Participant must be at the stand. Jury members may visit stands without notice. In some sections, the jury may invite a Team to a separate room for a defense or interview; the Participants’ absence from the stand during that time is not a violation.
+
+9.6 The Team is responsible for the content and design of its stand, including its compliance with the legislation of the Republic of Kazakhstan. The Organizer bears no responsibility for stand materials.
+
+## 10. Judging
+
+10.1 Each section has its own judging system, set by its Appendix, and may make it open or closed.
+
+## 11. Academic Integrity and Use of AI
+
+11.1 The project, its code, data, texts and visual materials must be created by the Team. Third-party libraries, frameworks, datasets, APIs, pre-trained models and published sources may be used; they must be cited in the documentation if the section Appendix requires it.
+
+11.2 AI tools (coding assistants, chatbots, generative models) are permitted in all sections unless the Appendix restricts them.
+
+11.3 Undisclosed use of AI tools, or inability to explain work presented as one’s own, is a breach of academic integrity.
+
+11.4 Projects presented at INFOMATRIX-ASIA or other competitions in previous years are admitted only if substantially improved. The Team names the previous competition and describes what is new. A previously presented project without substantial changes is not accepted.
+
+11.5 The Supervisor is responsible for ensuring that the results are genuine, the work contains no plagiarism, and the Participants did the work themselves.
+
+## 12. Violations and Penalties
+
+12.1 Penalties are imposed by the Section Chair and approved by the Organizing Committee. Before a decision is made, the Team is given an opportunity to explain. Penalties are proportionate to the violation:
+
+| Violation | Penalty |
+| --- | --- |
+| Missing or incomplete AI Use Declaration, source citations or materials that can be corrected without affecting the result | Warning; correction within the deadline set by the Section Chair |
+| Undisclosed use of AI; a Participant cannot explain a substantial part of the work presented as their own | Score reduction on the affected criteria, or disqualification if the work was mostly not done by the Team |
+| Plagiarism; submitting someone else’s work; falsification of data or results | Disqualification; the Organizing Committee may bar the Participants and the Supervisor from the next Competition |
+| Previously presented project without substantial changes (11.4) | Rejection at the Online Selection or disqualification at the Final |
+| Interference by the Supervisor or another adult during judging (8.4) | Warning; if repeated – score reduction or disqualification |
+| Disrespectful behavior, bullying, damage to property, breach of safety rules | Warning, removal from the venue, or disqualification, depending on severity |
+
+12.2 Disqualification cancels all of the Team’s scores and awards in the current Competition. Awards already issued are revoked.
+
+## 13. Safety and Prohibited Projects
+
+13.1 The following are not permitted:
+- equipment prohibited for use by minors; experiments involving cruelty to animals; substances hazardous to human or animal health (toxic, radioactive, carcinogenic or mutagenic compounds, pathogenic microorganisms and viruses, alcohol, tobacco);
+- projects that collect or process personal data of real people without their informed consent, or that publish such data;
+- deepfakes and other synthetic materials featuring real, recognizable people without their consent;
+- software designed to cause harm: malware, unauthorized access tools, surveillance of people, circumvention of security systems;
+- discriminatory, violent or other content inappropriate for a school audience.
+
+13.2 Projects involving surveys or user testing describe how consent was obtained and how the data was anonymized.
+
+## 14. Personal Data, Media and Intellectual Property
+
+14.1 The Organizer processes the personal data of Participants and Supervisors in accordance with the Law of the Republic of Kazakhstan “On Personal Data and Its Protection” solely for organizing the Competition, issuing certificates and diplomas, and reporting to supporting organizations, partners and grant-makers. For Participants under 18, consent is given by a parent (legal guardian) or the Supervisor.
+
+14.2 Personal data is retained to maintain the register of winners and to verify diplomas. A data subject may request access to or correction of their data at infomatrix@bil.edu.kz.
+
+14.3 Photo and video recording takes place during the Final; the Organizer may use these materials to cover and promote the Competition.
+
+14.4 All intellectual property rights to a project remain with its authors. By taking part, the Participants and the Team grant the Organizer a non-exclusive, royalty-free, perpetual right to use photos and videos featuring the Participants, their names, projects, videos and their descriptions, and other materials created for or during the Competition, for advertising and promoting INFOMATRIX, INFOMATRIX-ASIA and the International Foundation “Bilim-Innovation”, including in future seasons. For Participants under 18, consent to the use of their image is given by a parent (legal guardian) when submitting the application, or by the Supervisor.
+
+## 15. Fees and Logistics
+
+15.1 Participation is subject to a fee for citizens of other countries.
+
+15.2 Travel, accommodation and meals are at the participants’ own expense, unless the Organizer announces otherwise.
+
+15.3 The Organizer issues visa invitations to foreign Teams invited to the Final upon a request submitted within the deadlines announced by the Organizing Committee. The Organizer does not guarantee that a visa will be issued.
+
+15.4 The Organizer is not responsible for participants’ personal belongings and equipment left unattended.
+
+15.5 The Organizer is not responsible for Participants and chaperones while traveling to and from the Competition venue, before the start and after the end of Competition events, or outside its program, including accommodation, getting around the city, and any incidents during that time.
+
+## 16. Awards
+
+16.1 Awards are given separately in each section (and in each age group, if the Appendix establishes them).
+
+16.2 First-, Second- and Third-Degree Diplomas are awarded to Teams that presented at the Final, based on their final score, within the following limits. Shares are calculated from the number of Teams that are presented in the section, rounded down.
+
+| Diploma | Maximum share of finalists |
+| --- | --- |
+| First Degree | 10% |
+| Second Degree | 15% |
+| Third Degree | 20% |
+
+16.3 On the jury’s recommendation, the Organizing Committee may increase or decrease the diploma shares, or not award a diploma of any degree, including the First Degree, if the jury considers that no project deserves it.
+
+16.4 The Organizing Committee may establish special awards (Grand Prix, partner prizes, etc.).
+
+16.5 Every Participant who attended the Final receives a participation certificate, subject to clause 8.3. Diplomas are awarded only to Participants who personally defended the project at the Final. The Supervisor of each project receives one supervisor certificate.
+
+## 17. Amendments to the Rules
+
+17.1 Amendments to the Rules are approved by the Organizing Committee and published on the website with the date and a description of the changes.
+
+17.2 Matters not covered by the Rules are decided by the Organizing Committee on the principles of fairness and equal treatment of all participants.
+
+17.3 The Rules take effect upon publication on the official website and remain in force until the Rules for the next Competition are approved.
+
+17.4 The Rules are interpreted by the Organizing Committee; its decision on matters of interpretation is final.
+
+17.5 In the event of force majeure (natural disasters, epidemics, decisions of government authorities, etc.), the Organizing Committee may postpone deadlines, change the format, including moving a stage online, or cancel the Competition in whole or in part, notifying participants through the official channels.

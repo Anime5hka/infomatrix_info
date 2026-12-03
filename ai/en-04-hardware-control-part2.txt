@@ -1,0 +1,8 @@
+INFOMATRIX-ASIA 2027 | 04-hardware-control | en | part 2 of 2
+Index of all files: https://anime5hka.github.io/infomatrix_info/ai/index.txt
+
+## A3.9 Eligibility and Authorship Review
+
+A3.9.1 At least two jury members or designated members of the Organizing Committee review the evidence. They may compare the project with earlier entries or published projects, examine the development record and code history, ask Participants individual technical questions, and request a short demonstration or an explanation of a design change.
+
+A3.9.2 The reviewers record the evidence, the Team’s response and their decision. A project may be declared ineligible only when the recorded evidence supports a violation of a published rule. The Team may ask the Organizing Committee to review the decision.

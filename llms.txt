@@ -2,6 +2,9 @@
 
 > Official 2027 INFOMATRIX-ASIA competition rules (General Rules Sections 1-17 and Section Appendices 1-8) plus website section cards.
 
+## Small files (use these if your tool truncates pages)
+- [Index of all documents in EN, RU, KZ](https://anime5hka.github.io/infomatrix_info/ai/index.txt)
+
 ## Single-file full dump for AI
 - [Complete verbatim docsforAI bundle](https://anime5hka.github.io/infomatrix_info/llms-full.txt)
 - [Complete verbatim docsforAI bundle (GitHub Raw)](https://raw.githubusercontent.com/Anime5hka/infomatrix_info/main/llms-full.txt)
