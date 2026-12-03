@@ -31,6 +31,8 @@
 
 **Исходный PDF-документ:** [2027 Rules for Organizing and Conducting the International Competition \_INFOMATRIX-ASIA\_.pdf](2027%20Rules%20for%20Organizing%20and%20Conducting%20the%20International%20Competition%20_INFOMATRIX-ASIA_.pdf)
 
+**Онлайн-версия правил, сохранённая 03.12.2026** (в ней 8 приоритетных тем Short Movie): [2027_Rules_INFOMATRIX-ASIA_online_2026-12-03.html](2027_Rules_INFOMATRIX-ASIA_online_2026-12-03.html) — копия опубликованного Google Docs без служебных скриптов.
+
 ---
 
 ## Сравнение всех 8 секций
@@ -70,6 +72,7 @@ infomatrix_info/
 ├── llms-full.txt                               # Все 17 файлов docsforAI одним файлом для ИИ-чатов
 ├── .nojekyll
 ├── 2027 Rules for Organizing and Conducting the International Competition _INFOMATRIX-ASIA_.pdf
+├── 2027_Rules_INFOMATRIX-ASIA_online_2026-12-03.html
 ├── docsforAI/                                  # Дословные тексты на английском (17 файлов .md + index.html)
 │   ├── index.html
 │   ├── 00_General_Rules.md
