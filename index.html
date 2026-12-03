@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+  <!DOCTYPE html>
 <html lang="ru">
 <head>
   <meta charset="UTF-8" />
@@ -163,15 +163,13 @@
       <div class="eyebrow">INFOMATRIX-ASIA 2027 · DOCUMENTATION HUB</div>
       <h1>Правила и все 8 секций конкурса</h1>
       <p class="lead">
-        Официальные правила 2027 года и карточки всех 8 секций с сайта. Читайте на русском или казахском, либо в 1 клик скопируйте/скачайте весь пакет для ChatGPT, Gemini или Claude.
+        Официальные правила 2027 года и карточки всех 8 секций с сайта. Читайте на русском или казахском, а ChatGPT, Gemini или Claude дайте ссылку на список маленьких файлов.
       </p>
       <div class="ai-box">
-        <div class="ai-box-title">Быстрый доступ для ИИ-чатов (ChatGPT / Gemini / Claude — все 17 файлов docsforAI разом):</div>
+        <div class="ai-box-title">Для ИИ-чатов (ChatGPT / Gemini / Claude): документы маленькими файлами</div>
         <div class="ai-actions">
-          <button class="btn btn-primary" onclick="copyFullBundle(this)">Скопировать всё для ИИ (1 клик)</button>
-          <a class="btn" href="llms-full.txt" download="infomatrix_2027_docsforAI.txt">Скачать llms-full.txt</a>
-          <button class="btn" onclick="copyText('https://anime5hka.github.io/infomatrix_info/llms-full.txt', this)">Скопировать ссылку</button>
-          <a class="btn" href="llms-full.txt">Открыть llms-full.txt</a>
+          <button class="btn btn-primary" onclick="copyText('https://anime5hka.github.io/infomatrix_info/ai/index.txt', this)">Скопировать ссылку для ИИ</button>
+          <a class="btn" href="ai/index.txt">Открыть список файлов</a>
           <a class="btn" href="docsforAI/">Каталог docsforAI/</a>
           <a class="btn" href="https://github.com/Anime5hka/infomatrix_info">GitHub</a>
         </div>
@@ -213,7 +211,7 @@
       <section class="card">
         <h2>For AI — Verbatim English (docsforAI/)</h2>
         <ul class="links">
-          <li><a href="llms-full.txt">llms-full.txt (All 17 files combined)</a><button class="preview-btn" onclick="openDoc('llms-full.txt')">View</button></li>
+          <li><a href="ai/index.txt">ai/index.txt (small files for chat bots)</a><button class="preview-btn" onclick="openDoc('ai/index.txt')">View</button></li>
           <li><a href="docsforAI/00_General_Rules.md">00_General_Rules.md</a><button class="preview-btn" onclick="openDoc('docsforAI/00_General_Rules.md')">View</button></li>
           <li><a href="docsforAI/Appendix_1_AI_Solutions.md">Appendix_1_AI_Solutions.md</a><button class="preview-btn" onclick="openDoc('docsforAI/Appendix_1_AI_Solutions.md')">View</button></li>
           <li><a href="docsforAI/Appendix_2_AI_Hackathon_with_IoT.md">Appendix_2_AI_Hackathon_with_IoT.md</a><button class="preview-btn" onclick="openDoc('docsforAI/Appendix_2_AI_Hackathon_with_IoT.md')">View</button></li>
@@ -259,24 +257,6 @@
       ta.select();
       document.execCommand('copy');
       document.body.removeChild(ta);
-    }
-
-    async function copyFullBundle(btn) {
-      const status = document.getElementById('ai-status');
-      const prev = btn.textContent;
-      btn.textContent = 'Загрузка...';
-      try {
-        const res = await fetch('llms-full.txt');
-        if (!res.ok) throw new Error('HTTP ' + res.status);
-        const text = await res.text();
-        await writeClipboard(text);
-        btn.textContent = 'Скопировано!';
-        status.textContent = 'Весь docsforAI (' + Math.round(text.length / 1024) + ' КБ) скопирован в буфер — можно сразу вставить в ChatGPT / Gemini / Claude.';
-      } catch (e) {
-        btn.textContent = 'Ошибка';
-        status.textContent = 'Не удалось скопировать: ' + e.message + '. Используйте кнопку «Скачать llms-full.txt».';
-      }
-      setTimeout(() => { btn.textContent = prev; }, 2500);
     }
 
     async function copyText(str, btn) {

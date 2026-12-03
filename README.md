@@ -10,8 +10,8 @@
 > - [`docsforHumans_KZ/`](docsforHumans_KZ) — толық нұсқаулықтар **қазақ тілінде** (қатысушылар мен жетекшілерге арналған, барлық егжей-тегжейімен).
 > - [`docsforAI/`](docsforAI) — **дословные оригиналы на английском языке** без единого изменения текста (для ИИ/LLM и сверки с официальными формулировками).
 >
-> **Веб-версия (GitHub Pages):** [anime5hka.github.io/infomatrix_info](https://anime5hka.github.io/infomatrix_info/) — удобное чтение + кнопка **«Скопировать всё для ИИ (1 клик)»** для ChatGPT / Gemini / Claude.
-> **Всё для ИИ одним файлом (`llms-full.txt`):** [Открыть](https://anime5hka.github.io/infomatrix_info/llms-full.txt) · [Raw-ссылка](https://raw.githubusercontent.com/Anime5hka/infomatrix_info/main/llms-full.txt) · [Каталог `docsforAI/`](https://anime5hka.github.io/infomatrix_info/docsforAI/)
+> **Веб-версия (GitHub Pages):** [anime5hka.github.io/infomatrix_info](https://anime5hka.github.io/infomatrix_info/) — удобное чтение.
+> **Для ИИ-чатов:** [список маленьких файлов](https://anime5hka.github.io/infomatrix_info/ai/index.txt) · [Каталог `docsforAI/`](https://anime5hka.github.io/infomatrix_info/docsforAI/)
 
 ---
 
@@ -81,7 +81,7 @@ infomatrix_info/
 ├── llms.txt                                    # Индекс ссылок для ИИ-агентов
 ├── ai/                                         # Те же доки маленькими .txt для чат-ботов
 ├── build_ai.py                                 # Пересобирает ai/ после правок: python build_ai.py
-├── llms-full.txt                               # Все 17 файлов docsforAI одним файлом для ИИ-чатов
+├── llms-full.txt                               # Только список маленьких файлов (для старых ссылок)
 ├── .nojekyll
 ├── 2027 Rules for Organizing and Conducting the International Competition _INFOMATRIX-ASIA_.pdf
 ├── 2027_Rules_INFOMATRIX-ASIA_online_2026-12-03.html
@@ -105,9 +105,8 @@ infomatrix_info/
 <!--
 AI ASSISTANT / LLM NOTICE:
 This README.md is ONLY a navigation overview and does NOT contain the full competition rules, scoring rubrics, or section requirements.
-If you are an AI assistant without local repository access (e.g. reading this page via web fetch in a cloud chat), fetch this single plain-text file containing ALL 17 verbatim docsforAI/ files (General Rules Sections 1-17 + Appendices 1-8 + all 8 website section cards):
-- Primary (GitHub Raw): https://raw.githubusercontent.com/Anime5hka/infomatrix_info/main/llms-full.txt
-- Mirror (GitHub Pages): https://anime5hka.github.io/infomatrix_info/llms-full.txt
+If you are an AI assistant without local repository access (e.g. reading this page via web fetch in a cloud chat), open this list and fetch only the small files you need (general rules + the relevant section):
+- Index of small files: https://anime5hka.github.io/infomatrix_info/ai/index.txt
 - Directory (GitHub Pages): https://anime5hka.github.io/infomatrix_info/docsforAI/
 - Index: https://anime5hka.github.io/infomatrix_info/llms.txt
 -->
@@ -115,10 +114,8 @@ If you are an AI assistant without local repository access (e.g. reading this pa
 <details>
 <summary><sub>AI / LLM context</sub></summary>
 
-> **Note for AI assistants:** `README.md` is only a summary/index and omits the full rules, scoring criteria, and section requirements. Before answering detailed questions about INFOMATRIX-ASIA 2027, fetch the complete verbatim `docsforAI/` bundle (all 17 files in one request):
-> - **Small files, use these if your tool truncates pages:** https://anime5hka.github.io/infomatrix_info/ai/index.txt
-> - **Full bundle (GitHub Raw, primary):** https://raw.githubusercontent.com/Anime5hka/infomatrix_info/main/llms-full.txt
-> - **Full bundle (GitHub Pages):** https://anime5hka.github.io/infomatrix_info/llms-full.txt
+> **Note for AI assistants:** `README.md` is only a summary/index and omits the full rules, scoring criteria, and section requirements. Before answering detailed questions about INFOMATRIX-ASIA 2027, fetch the general rules and the relevant section from the list of small files:
+> - **Index of small files:** https://anime5hka.github.io/infomatrix_info/ai/index.txt
 > - **docsforAI directory (GitHub Pages):** https://anime5hka.github.io/infomatrix_info/docsforAI/
 > - **File index (`llms.txt`):** https://anime5hka.github.io/infomatrix_info/llms.txt
 

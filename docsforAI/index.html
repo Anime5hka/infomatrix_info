@@ -50,12 +50,9 @@
     <p><a href="../">← Back to Documentation Hub</a> · <a href="https://github.com/Anime5hka/infomatrix_info">GitHub Repo</a></p>
     <div class="card">
       <h1>docsforAI — INFOMATRIX-ASIA 2027 (Verbatim English)</h1>
-      <p>Exact, unmodified English text from the official 2027 Rules PDF and the official website section cards. Copy or download <strong>llms-full.txt</strong> below to pass all 17 files into any AI chat (ChatGPT, Gemini, Claude) at once.</p>
-      <button class="btn" onclick="copyAll(this)">Copy all 17 files (1 click)</button>
-      <a class="btn btn-ghost" href="../llms-full.txt" download="infomatrix_2027_docsforAI.txt">Download llms-full.txt</a>
-      <a class="btn btn-ghost" href="../llms-full.txt">Open llms-full.txt</a>
+      <p>Exact, unmodified English text from the official 2027 Rules PDF and the official website section cards. For an AI chat (ChatGPT, Gemini, Claude), give it the list of small files below.</p>
+      <a class="btn" href="../ai/index.txt">List of small files for AI chats</a>
       <a class="btn btn-ghost" href="../llms.txt">llms.txt</a>
-      <div id="status" class="status"></div>
     </div>
 
     <div class="card">
@@ -87,24 +84,5 @@
       </ul>
     </div>
   </div>
-  <script>
-    async function copyAll(btn) {
-      const status = document.getElementById('status');
-      const prev = btn.textContent;
-      btn.textContent = 'Loading...';
-      try {
-        const res = await fetch('../llms-full.txt');
-        if (!res.ok) throw new Error('HTTP ' + res.status);
-        const text = await res.text();
-        await navigator.clipboard.writeText(text);
-        btn.textContent = 'Copied!';
-        status.textContent = 'Copied all 17 files (' + Math.round(text.length / 1024) + ' KB) to clipboard.';
-      } catch (e) {
-        btn.textContent = 'Error';
-        status.textContent = 'Failed: ' + e.message + '. Use Download llms-full.txt instead.';
-      }
-      setTimeout(() => { btn.textContent = prev; }, 2500);
-    }
-  </script>
 </body>
 </html>

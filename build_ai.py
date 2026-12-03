@@ -77,11 +77,9 @@ def main():
     index_text = '\n'.join(index) + '\n'
     write('ai/index.txt', index_text)
 
-    # Put the same list at the top of llms-full.txt, so a truncated read still shows every link.
-    marker = '=== END OF FILE LIST ===\n\n'
-    full = read('llms-full.txt').split(marker)[-1]
-    write('llms-full.txt', 'THIS FILE IS LONG. If your tool cuts it off, open the small files below instead.\n\n'
-          + index_text + marker + full)
+    # Old links point to llms-full.txt: give them the list instead of one huge file.
+    write('llms-full.txt', index_text)
+
     print(len(docs), 'documents,', len(glob.glob('ai/*.txt')), 'files')
 
 
