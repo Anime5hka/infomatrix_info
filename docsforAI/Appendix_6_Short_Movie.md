@@ -9,14 +9,12 @@ A6.1.2 Music videos, social media clips, social experiments and similar formats 
 ## A6.2 Priority Topics
 
 A6.2.1 Films on the topics below are given priority by the jury. Films on other topics may advance and receive awards, but are not eligible for First Place:
-- The Future of AI in Everyday Life;
 - Balancing Tradition and Modernity;
-- Living with AI Companions;
+- Living with AI;
 - Burnout Generation;
 - Misunderstanding between Youth and Elders;
 - Reclaiming Native Language;
 - The Cost of Appearing Successful;
-- Old Customs in Modern Contexts;
 - Identity beyond Social Media;
 - Life beyond Grades and Rankings.
 
